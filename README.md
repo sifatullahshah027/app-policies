@@ -16,6 +16,7 @@ Store Connect, the Play Console and the app itself:
 | Stud Finder: Wall Scanner | https://sifatullahshah027.github.io/app-policies/stud-finder/privacy-policy.html |
 | Guitar Tuner: Chromatic | https://sifatullahshah027.github.io/app-policies/guitar-tuner/privacy-policy.html |
 | Pullwise: TCG Card Scanner | https://sifatullahshah027.github.io/app-policies/pullwise/privacy-policy.html |
+| Antique Scanner: Identify & Value | https://sifatullahshah027.github.io/app-policies/antique-scanner/privacy-policy.html |
 | General policy (apps without their own page) | https://sifatullahshah027.github.io/app-policies/apps/privacy-policy.html |
 
 **Never rename or move a published file.** The URL is set in both store
