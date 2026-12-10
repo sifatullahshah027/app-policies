@@ -18,6 +18,7 @@ Store Connect, the Play Console and the app itself:
 | Pullwise: TCG Card Scanner | https://sifatullahshah027.github.io/app-policies/pullwise/privacy-policy.html |
 | Antique Scanner: Identify & Value | https://sifatullahshah027.github.io/app-policies/antique-scanner/privacy-policy.html |
 | NoteScan: BankNote ID | https://sifatullahshah027.github.io/app-policies/note-scan/privacy-policy.html |
+| Unwrap | https://sifatullahshah027.github.io/app-policies/unwrap/privacy-policy.html |
 | General policy (apps without their own page) | https://sifatullahshah027.github.io/app-policies/apps/privacy-policy.html |
 
 **Never rename or move a published file.** The URL is set in both store
