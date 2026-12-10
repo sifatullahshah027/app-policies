@@ -32,8 +32,8 @@ assets/policy.css          shared styles (light and dark)
 <app>/privacy-policy.html  that app's policy, covering both stores
 <app>/support.html         support page: contact, cancelling, restoring
 <app>/terms.html           custom Terms of Use / EULA (only apps that need one)
-<app>/delete-account.html  account deletion steps (apps with accounts; Play's
-                           "delete account URL")
+<app>/delete-account.html  data or account deletion steps (Play's "delete
+                           account URL"; also apps with only an anonymous id)
 <app>/img/                 screenshots used by those pages
 <app>/index.html           redirects to the policy
 .nojekyll                  serve files as-is, without Jekyll
