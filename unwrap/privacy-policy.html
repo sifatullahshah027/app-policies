@@ -10,7 +10,7 @@
 <body>
 <main>
 <h1>Unwrap Privacy Policy</h1>
-<p class="meta">Effective 10 December 2026 · Applies to Unwrap on the Apple App Store (iPhone and iPad) and Google Play (Android)</p>
+<p class="meta">Effective 14 December 2026 · Applies to Unwrap on the Apple App Store (iPhone and iPad) and Google Play (Android)</p>
 
 <p>Unwrap turns a photo into a sliding-tile puzzle with a hidden note inside, so you can send it as a gift. It also has a daily puzzle, a Discover list, duels and a leaderboard. This policy explains what data the app handles, where it goes and why. It covers both the iOS app and the Android app, which work the same way. Where they differ, we say so.</p>
 
@@ -19,17 +19,19 @@
 <div class="summary">
 <strong>The short version</strong>
 <ul>
-  <li>There is <strong>no account and no sign-in</strong>, and in this version we run <strong>no servers</strong> for Unwrap. The app makes no network requests of its own.</li>
-  <li>The photos you pick or take, your hidden notes and your “From” name <strong>stay on your device</strong>. The app does not upload them anywhere.</li>
+  <li>There is <strong>no sign-up</strong>: no email, phone number or password is needed. The app gives each install a random anonymous ID so that our server can tell which puzzles are yours.</li>
+  <li>If you want your puzzles back on a new phone, you can <strong>choose</strong> to sign in with Apple or Google in Settings. We then keep the email address that Apple or Google gives us (Apple lets you hide yours). You can skip this; the app works the same without it.</li>
+  <li>When you <strong>send a puzzle</strong>, its photo, hidden note and “From” name are uploaded to our server, so that the link can open the gift on another phone.</li>
+  <li><strong>Anyone who has the link</strong> can play the puzzle and see its photo. The hidden note is released only after the server has checked that the puzzle was solved. Share the link only with the people the gift is for.</li>
+  <li>When you <strong>solve a puzzle</strong> (a gift, the daily puzzle, a Discover puzzle or a duel), your first name, time, moves and peeks are saved and shown on that puzzle's leaderboard.</li>
   <li>The app has <strong>no ads, no analytics, no crash reporting and no tracking</strong>. It does not use the advertising identifier.</li>
-  <li>When you share a puzzle, your device's share sheet or the app you choose (for example WhatsApp or Messages) sends it, under that app's own policy.</li>
+  <li>You can delete everything from our server at any time: <strong>Settings → Delete my data</strong>. See <a href="delete-account.html">Delete your data</a>.</li>
   <li>Optional <strong>Unwrap Plus</strong> is sold and processed by Apple or Google. We never see your payment details. See <a href="#purchases">Unwrap Plus</a>.</li>
-  <li>We collect <strong>no personal data</strong> from anyone.</li>
 </ul>
 </div>
 
 <h2 id="version">1. About this version</h2>
-<p>In the current version of Unwrap, the daily puzzle, the Discover list, duels and the leaderboard show sample content that ships inside the app. They do not connect to any server, and nothing you do in them is sent anywhere. Online gifting, where a puzzle link opens your gift on the recipient's phone, is not live yet. <strong>Before the app sends any data to our servers, we will update this policy and its effective date</strong>, and the store privacy labels with it.</p>
+<p>Sending a puzzle, opening one from a link, the hidden note, the lists of gifts you received and sent, leaderboards, duels, the daily puzzle, the Discover list and your profile numbers use our server. Only the short demo puzzle in the introduction works without it. <strong>Before the app sends any new kind of data to our server, we will update this policy and its effective date, and the store privacy labels with it.</strong></p>
 
 <h2 id="photos">2. Photos and the camera</h2>
 <p>To make a puzzle you choose a photo in one of two ways:</p>
@@ -37,98 +39,134 @@
   <li><strong>Choose a photo:</strong> the app opens your device's own photo picker (the system photo picker on iPhone and iPad, and the system photo picker on Android). Only the photo you select is handed to Unwrap. The app does not browse or read the rest of your library.</li>
   <li><strong>Camera:</strong> the camera opens only when you tap <strong>Camera</strong>, and only to take the photo for your puzzle. On iPhone and iPad, iOS asks for camera permission the first time.</li>
 </ul>
-<p>The photo is cropped and kept in the app's memory on your device while you build and play the puzzle. <strong>The app does not upload your photo to us or to anyone else.</strong> It leaves your device only if you share it yourself (see section 4).</p>
+<p>The photo is cropped to a square on your device. <strong>Nothing is uploaded while you choose, crop and set up the puzzle.</strong> Only when you tap <strong>Send it</strong> is the cropped square photo uploaded (see section 3). The original photo, and the parts you cropped away, never leave your device.</p>
 
-<h2 id="notes">3. Hidden notes, names and other data on your device</h2>
+<h2 id="server">3. What is stored on our server</h2>
+<div class="table-wrap">
+<table>
+  <tr><th>Data</th><th>When</th><th>Who can see it</th></tr>
+  <tr><td>Anonymous ID</td><td>Created the first time the app needs the server. It is a random identifier for this install, not tied to your name, email or phone number.</td><td>Only us. Other people's apps see it only as an internal identifier on your puzzles and leaderboard rows.</td></tr>
+  <tr><td>Optional sign-in with Apple or Google: an account identifier from Apple or Google, and the email address they share (with Apple, this can be a private relay address that hides your real one)</td><td>Only if you tap Continue with Apple or Continue with Google in Settings. It is linked to your anonymous ID, so your puzzles come back when you sign in on another phone. We do not receive your password, contacts or anything else from your Apple or Google account.</td><td>Only us. It is never shown to other players.</td></tr>
+  <tr><td>The cropped photo of a puzzle, and a small copy of it for lists</td><td>When you tap Send it.</td><td>Anyone who has the puzzle link and the app.</td></tr>
+  <tr><td>The hidden note and its signature</td><td>When you tap Send it.</td><td>You, and anyone who has the link after the server has confirmed their solve. It is never part of the link or of the link's web page.</td></tr>
+  <tr><td>“From” name, grid size and wrap of a puzzle, and when it was sent</td><td>When you tap Send it.</td><td>Anyone who has the puzzle link and the app.</td></tr>
+  <tr><td>Your solve: first name, time, moves, peeks, and the list of moves you made</td><td>When you solve a gift, the daily puzzle, a Discover puzzle or a duel. The server replays the moves to check the solve; it stores the name, time, number of moves and peeks, and for the daily puzzle its date (for your streak).</td><td>For a gift or a duel: the sender, and anyone who has that puzzle's link and the app. For the daily puzzle and Discover: everyone who uses the app (a public leaderboard showing your first name).</td></tr>
+  <tr><td>Duels: who challenged whom, both first names and both results</td><td>When you challenge someone, or solve a duel you were sent. The server makes a separate copy of the puzzle's photo for the duel, without the hidden note. A duel shared as a link can be joined by whoever opens the link first.</td><td>The two players. The copy of the photo: anyone who has the duel's link and the app.</td></tr>
+  <tr><td>Which gifts you opened</td><td>When you open a gift from a link or are challenged to a duel, so it shows on your Home screen.</td><td>Only you.</td></tr>
+  <tr><td>Your first name</td><td>When you enter it in the app.</td><td>Only you, and other players where it appears next to your solve.</td></tr>
+</table>
+</div>
+<p><strong>People you can challenge.</strong> The duel screen lists people you have exchanged a puzzle with: those whose gift you opened, and those who solved a puzzle you sent. It shows the first name they used. The app does not read your contacts.</p>
+<p><strong>Daily and Discover photos</strong> are stock photos that we supply. They are not users' photos.</p>
+<p>We look at this data only when we must: to keep the service working, to answer a request from you, or to deal with a report of abuse or a legal duty.</p>
+<p>Like every internet service, our hosting provider's servers receive your device's IP address and basic request details when the app or the link page connects. The provider keeps such logs for security and reliability for a limited time. We do not use them to identify or track you.</p>
+
+<h2 id="notes">4. Data that stays on your device</h2>
 <div class="table-wrap">
 <table>
   <tr><th>Data</th><th>What it is</th></tr>
-  <tr><td>Hidden note and “From” name</td><td>The message you type to hide in a puzzle and the name you sign it with. Kept on your device while you create the gift.</td></tr>
-  <tr><td>First name</td><td>The first name you enter in the app, used to greet you. Stored on your device.</td></tr>
+  <tr><td>Downloaded photos</td><td>Photos of puzzles you opened are kept in the app's cache on your device, so they are not downloaded again. “Delete my data” and uninstalling remove them.</td></tr>
+  <tr><td>Drafts</td><td>The photo, note and “From” name of a puzzle you are still making. Nothing is uploaded before you tap Send it.</td></tr>
   <tr><td>Settings</td><td>Haptics, sounds, number tiles, swipe to slide, theme and notification preferences.</td></tr>
-  <tr><td>App state</td><td>Whether you have seen the introduction and the permission explainer screens.</td></tr>
+  <tr><td>App state</td><td>Whether you have seen the introduction and the permission explainer screens, and your sign-in to the anonymous ID.</td></tr>
   <tr><td>Unwrap Plus status</td><td>Whether Unwrap Plus is active, as last reported by the store, so Plus works offline.</td></tr>
 </table>
 </div>
-<p>This data is stored in the app's private storage on your device. It is never sent to us. Deleting the app removes all of it. Your device's own backup (iCloud or Google backup) may include it, under your agreement with Apple or Google.</p>
+<p>This data is stored in the app's private storage on your device. Deleting the app removes it. Your device's own backup (iCloud or Google backup) may include it, under your agreement with Apple or Google.</p>
 
-<h2 id="sharing">4. Sharing a puzzle</h2>
-<p>When you send or save a puzzle, Unwrap hands a link and/or an image to your device's operating system, which opens the app you choose:</p>
+<p><strong>Language.</strong> The app shows its text in your device's language. It does not send your language to our server.</p>
+
+<h2 id="sharing">5. Sharing a puzzle</h2>
+<p>After a puzzle is sent, Unwrap hands its link, or an image, to your device's operating system, which opens the app you choose:</p>
 <ul>
   <li><strong>Share:</strong> opens your device's share sheet with the puzzle link, or with a QR code image of it.</li>
   <li><strong>WhatsApp</strong> and <strong>Messages:</strong> open those apps with the puzzle link filled in.</li>
   <li><strong>Save photo:</strong> hands the solved photo, as an image, to the share sheet so you can save or send it.</li>
 </ul>
-<p>What you then send, and to whom, is handled by the app you choose under its own privacy policy. We do not receive a copy. In this version the puzzle link is not yet backed by a server, so it will not open the gift on another phone until online gifting launches.</p>
+<p>What you then send, and to whom, is handled by the app you choose under its own privacy policy. The link opens a small web page that we host. That page contains no photo and no note: it only offers to open the puzzle in the app. <strong>Anyone who gets the link can open the puzzle, and people can pass a link on</strong>, so share it only with the people the gift is for.</p>
 
-<h2 id="notifications">5. Notifications</h2>
+<h2 id="notifications">6. Notifications</h2>
 <p>The app has notification preference switches and a screen that explains them. In this version Unwrap <strong>does not ask for notification permission and sends no notifications</strong>. Your preferences are only stored on your device.</p>
 
-<h2 id="purchases">6. Unwrap Plus</h2>
+<h2 id="purchases">7. Unwrap Plus</h2>
 <p>Unwrap is free to use. Optional <strong>Unwrap Plus</strong> is an auto-renewing subscription, weekly or yearly, that unlocks 12 extra wraps and the 6x6 grid. People who receive your puzzles never need Plus.</p>
 <ul>
   <li><strong>Who processes the payment:</strong> Apple, through In-App Purchase, on iPhone and iPad; Google, through Google Play Billing, on Android. You buy, pay, renew and cancel under your agreement with Apple or Google. We never see or receive your name, payment card, billing address or store account.</li>
   <li><strong>What the store shares with the app:</strong> which Plus product you hold and whether it is active. The app reads this on your device to turn Plus on or off.</li>
-  <li><strong>Nothing is sent to us.</strong> The app keeps only whether Plus is active (see section 3).</li>
+  <li><strong>Nothing about your purchase is sent to our server.</strong> The app keeps only whether Plus is active (see section 4).</li>
 </ul>
 <p>Apple's and Google's handling of your purchase is described in the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-<h2 id="permissions">7. Device permissions</h2>
+<h2 id="permissions">8. Device permissions</h2>
 <div class="table-wrap">
 <table>
   <tr><th>Permission</th><th>Why</th><th>If you decline</th></tr>
   <tr><td>Camera (iOS)</td><td>To take a photo for your puzzle, only when you tap Camera.</td><td>You can still choose a photo from your library.</td></tr>
   <tr><td>Photos (iOS)</td><td>The photo picker shows your photos so you can choose one. Only the photo you pick reaches the app.</td><td>The system picker works without full library access.</td></tr>
-  <tr><td>Internet and network state (Android)</td><td>Declared by the purchase and link-opening components, to check Unwrap Plus with Google Play. The app makes no network requests of its own.</td><td>Not asked.</td></tr>
+  <tr><td>Internet and network state (Android)</td><td>To send and open puzzles through our server, and to check Unwrap Plus with Google Play.</td><td>Not asked.</td></tr>
   <tr><td>Google Play billing (Android)</td><td>To buy and check Unwrap Plus through Google Play.</td><td>Not asked. Without it Plus cannot be bought on Android.</td></tr>
 </table>
 </div>
 <p>On Android the app asks for no permissions at runtime: the system photo picker and the system camera app work without them. Unwrap does not use your location, contacts, microphone or files, and it does not use the advertising identifier.</p>
 
-<h2 id="not">8. What we do not do</h2>
+<h2 id="not">9. What we do not do</h2>
 <ul>
-  <li>We do not upload your photos, notes or names.</li>
-  <li>We do not run a server for Unwrap in this version, and we keep no copy of anything you make.</li>
-  <li>We do not create accounts or user profiles.</li>
+  <li>We do not ask for your email address, phone number or a password.</li>
+  <li>We do not upload anything from your photo library except the cropped photo of a puzzle you chose to send.</li>
   <li>We do not use analytics, crash reporting, advertising or tracking of any kind.</li>
   <li>We do not receive or store your payment details.</li>
-  <li>We do not sell or share personal information.</li>
+  <li>We do not sell personal information, and we do not share it for advertising.</li>
+  <li>We do not use your photos or notes to train any system, or for any purpose other than delivering your gift.</li>
 </ul>
 
-<h2 id="processors">9. Who receives data</h2>
+<h2 id="processors">10. Who receives data</h2>
 <div class="table-wrap">
 <table>
   <tr><th>Provider</th><th>What for</th><th>Policy</th></tr>
+  <tr><td>Google (Firebase: Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Hosting)</td><td>Our hosting provider. It stores the data in section 3 and runs the server code and the link page, on our behalf and under our instructions. The database is in the European Union (multi-region) and the photos and server code are in Belgium.</td><td><a href="https://firebase.google.com/support/privacy">Firebase</a> · <a href="https://policies.google.com/privacy">Google</a></td></tr>
+  <tr><td>Apple (Sign in with Apple), Google (Google Sign-In)</td><td>Only if you choose to sign in: confirming who you are and giving us an account identifier and email address</td><td><a href="https://www.apple.com/legal/privacy/">Apple</a> · <a href="https://policies.google.com/privacy">Google</a></td></tr>
   <tr><td>Apple App Store, Google Play</td><td>Distribution, ratings and reviews, and payments for Unwrap Plus</td><td><a href="https://www.apple.com/legal/privacy/">Apple</a> · <a href="https://policies.google.com/privacy">Google</a></td></tr>
   <tr><td>The app you share with (for example WhatsApp or Messages)</td><td>Sending the link or image you chose to share</td><td>That app's own policy</td></tr>
+  <tr><td>People who have your puzzle link</td><td>They can see the puzzle's photo and “From” name, its leaderboard, and, after solving it, the hidden note</td><td>Not applicable</td></tr>
 </table>
 </div>
+<p><strong>Transfers outside your country.</strong> The data is stored in the European Union. Google may process some data, such as sign-in and security logs, in other countries including the United States, under its data-processing terms, which include the European Commission's standard contractual clauses where they are needed.</p>
 
-<h2 id="retention">10. How long data is kept</h2>
+<h2 id="retention">11. How long data is kept</h2>
 <div class="table-wrap">
 <table>
   <tr><th>Data</th><th>Kept</th></tr>
-  <tr><td>Photos, hidden notes and “From” names</td><td>On your device only, while you use them in the app. Never on our side.</td></tr>
-  <tr><td>First name, settings and Plus status on your device</td><td>Until you uninstall the app or clear its storage</td></tr>
+  <tr><td>Puzzles you sent (photo, hidden note, “From” name) and their leaderboards</td><td>Until you delete your data in the app, or ask us to delete them. Uninstalling the app does not delete them: see <a href="delete-account.html">Delete your data</a>.</td></tr>
+  <tr><td>Your solves (on other people's puzzles, the daily puzzle and Discover), your duels, your first name, your list of opened gifts, your anonymous ID, and your sign-in with Apple or Google if you added one</td><td>Until you delete your data in the app or ask us to. A solve or a duel is also deleted when the person who sent that puzzle deletes their data.</td></tr>
+  <tr><td>Drafts, settings and Plus status on your device</td><td>Until you uninstall the app or clear its storage</td></tr>
+  <tr><td>Hosting provider's server logs (IP address, request details)</td><td>For a limited time set by the provider, usually a few weeks</td></tr>
   <tr><td>Purchase records</td><td>Kept by Apple or Google under their own policies</td></tr>
   <tr><td>Emails you send us</td><td>For as long as we need them to answer you, and no more than 24 months</td></tr>
 </table>
 </div>
+<p>When data is deleted, it is removed from the live database and file storage straight away. Copies in the provider's backups expire on the provider's own schedule.</p>
 
-<h2 id="rights">11. Your rights and choices</h2>
-<p>Depending on where you live (for example, the EU, the UK, Switzerland or a US state with a privacy law), you may have the right to access, correct, delete or export personal data about you, to object to or restrict its processing, and to complain to your local data-protection authority. Because Unwrap keeps everything on your device, you control it directly: delete the app, or clear its storage on Android, to remove it all. See <a href="delete-account.html">Delete your data</a>. Purchase records are held by Apple or Google; ask them through your store account. For anything else, email <a href="mailto:sifatullahshah27@gmail.com">sifatullahshah27@gmail.com</a>. We will reply within 30 days.</p>
-<p><strong>Legal basis (GDPR and UK GDPR).</strong> Handling your photo, note and settings on your device, and checking an active Plus purchase on your device, is needed to provide the app and the purchase you asked for. If you email us, we use your message to answer you, based on our legitimate interest in helping you.</p>
+<h2 id="rights">12. Your rights and choices</h2>
+<p>Depending on where you live (for example, the EU, the UK, Switzerland or a US state with a privacy law), you may have the right to access, correct, delete or export personal data about you, to object to or restrict its processing, and to complain to your local data-protection authority.</p>
+<ul>
+  <li><strong>Delete:</strong> in the app, open Profile, then Settings, then <strong>Delete my data</strong>. This removes everything in section 3 that belongs to you. See <a href="delete-account.html">Delete your data</a> for what to do if you no longer have the app.</li>
+  <li><strong>Access, correction, export or anything else:</strong> email <a href="mailto:sifatullahshah27@gmail.com">sifatullahshah27@gmail.com</a>. If you did not sign in with Apple or Google, we may ask for your puzzle link or other details to find your data. We will reply within 30 days.</li>
+  <li><strong>If your photo is in someone else's puzzle</strong> and you want it removed, email us the link. We will review it and remove what should not be there.</li>
+  <li><strong>Sign out:</strong> Settings → Sign out. Your puzzles stay in your account; the phone starts fresh until you sign in again. Deleting your data also removes the sign-in, and on iPhone and iPad withdraws Unwrap's access to your Apple ID. You can also remove Unwrap at any time in your Apple ID settings (Sign in with Apple) or your Google Account (third-party connections).</li>
+  <li>Purchase records are held by Apple or Google; ask them through your store account.</li>
+</ul>
+<p><strong>Legal basis (GDPR and UK GDPR).</strong> Storing and delivering the puzzles you send, checking and recording solves, running duels and leaderboards, and checking an active Plus purchase are needed to provide the service you asked for (performance of a contract). Keeping the service secure and dealing with abuse rest on our legitimate interests. If you email us, we use your message to answer you, based on our legitimate interest in helping you.</p>
 
-<h2 id="children">12. Children</h2>
-<p>Unwrap is not directed to children under 13 (or under 16 where local law sets a higher age). The app collects no personal data from anyone, including children. If you believe a child has sent us personal information by email, contact us and we will delete it.</p>
+<h2 id="children">13. Children</h2>
+<p>Unwrap is not directed to children under 13 (or under 16 where local law sets a higher age), and we do not knowingly collect personal data from them. If you believe a child has sent a puzzle or sent us personal information, contact us and we will delete it.</p>
 
-<h2 id="security">13. Security</h2>
-<p>Your data is protected by your device's own security. Purchases are confirmed by Apple or Google. Keep your device's screen lock on.</p>
+<h2 id="security">14. Security</h2>
+<p>Data travels between the app and the server over encrypted connections (HTTPS/TLS) and is encrypted at rest by the hosting provider. Server rules limit what each app can read and write: for example, the hidden note cannot be read until the server has recorded a solve, and nobody can list other people's puzzles. Puzzle links are random codes, but a link is not a password: anyone who has it can open the puzzle. No system is perfectly secure, so do not put secrets such as passwords or card numbers in a photo or note.</p>
 
-<h2 id="changes">14. Changes to this policy</h2>
-<p>If we change how the app handles data, for example when online gifting launches, we will update this page and its effective date before the change ships. Significant changes will also be described in the app's release notes.</p>
+<h2 id="changes">15. Changes to this policy</h2>
+<p>If we change how the app handles data, for example when notifications start to use our server, we will update this page and its effective date before the change ships. Significant changes will also be described in the app's release notes.</p>
 
-<h2 id="contact">15. Contact</h2>
+<h2 id="contact">16. Contact</h2>
 <p>Questions, requests or complaints: <a href="mailto:sifatullahshah27@gmail.com">sifatullahshah27@gmail.com</a></p>
 
 <footer>
